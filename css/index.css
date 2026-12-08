@@ -88,21 +88,21 @@ a {
 
 .text {
   font-weight: 600;
-  color: #AAAAAA;
+  color: #FFB7D5;
   font-size: medium;
 }
 
 .btn:hover {
-  background: linear-gradient(0deg, #A47CF3, #683FEA);
+  background: linear-gradient(0deg, #EC407A, #FF80AB);
   box-shadow: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.4),
     inset 0px -4px 0px 0px rgba(0, 0, 0, 0.2),
-    0px 0px 0px 4px rgba(255, 255, 255, 0.2),
-    0px 0px 180px 0px #9917FF;
+    0px 0px 0px 4px rgba(255, 183, 213, 0.2),
+    0px 0px 180px 0px rgba(255, 128, 171, 0.7);
   transform: translateY(-2px);
 }
 
 .btn:hover .text {
-  color: white;
+  color: #FFD1E3;
 }
 
 .btn:hover .sparkle {
