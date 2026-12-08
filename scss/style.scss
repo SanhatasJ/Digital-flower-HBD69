@@ -67,6 +67,25 @@ body {
   transform: scale(0.9);
 }
 
+/* Title */
+.title {
+  position: fixed;
+  top: 8vh;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 90%;
+  z-index: 1000;
+
+  color: #FFB7D5;
+  font-size: clamp(20px, 4vw, 36px);
+  font-family: sans-serif;
+  font-weight: bold;
+  text-align: center;
+
+  text-shadow: 0 0 10px rgba(255, 128, 171, 0.8);
+}
+
 .flower {
   position: absolute;
   bottom: 10vmin;
@@ -76,7 +95,7 @@ body {
   --fl-speed: 0.8s;
 
   &--1 {
-    animation: moving-flower-1 4s linear infinite;
+    animation: moving-flower-1 4s ease-in-out infinite;
     .flower__line {
       $delay: 0.3s;
 
@@ -114,7 +133,7 @@ body {
   &--2 {
     left: 50%;
     transform: rotate(20deg);
-    animation: moving-flower-2 4s linear infinite;
+    animation: moving-flower-2 4s ease-in-out infinite;
     .flower__line {
       height: 60vmin;
       animation-delay: 0.6s;
@@ -142,7 +161,7 @@ body {
   &--3 {
     left: 50%;
     transform: rotate(-15deg);
-    animation: moving-flower-3 4s linear infinite;
+    animation: moving-flower-3 4s ease-in-out infinite;
     .flower__line {
       animation-delay: 0.9s;
       &__leaf {

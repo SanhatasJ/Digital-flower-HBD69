@@ -1,22 +1,24 @@
+document.addEventListener("DOMContentLoaded", () => {
+  const titleElement = document.getElementById("title");
 
-onload = () => {
-  const c = setTimeout(() => {
+  // Wait before starting the flower animation
+  setTimeout(() => {
+    // Start flower animations
     document.body.classList.remove("not-loaded");
 
-    const titles = ('I LOVE U').split('')
-    const titleElement = document.getElementById('title');
+    // Text animation
+    const message = "This is the FLOWER for u!";
     let index = 0;
 
     function appendTitle() {
-      if (index < titles.length) {
-        titleElement.innerHTML += titles[index];
+      if (index < message.length) {
+        titleElement.textContent += message[index];
         index++;
-        setTimeout(appendTitle, 300); // 1000ms delay
+
+        setTimeout(appendTitle, 120);
       }
     }
 
     appendTitle();
-
-    clearTimeout(c);
   }, 1000);
-};
+});
